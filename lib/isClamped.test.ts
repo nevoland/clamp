@@ -21,4 +21,6 @@ test("checks if values are clamped", () => {
   expect(isClamped(999)).toBe(true);
   expect(isClamped(10, 0)).toBe(true);
   expect(isClamped(-1, undefined, 0)).toBe(true);
+
+  expect(isClamped(NaN, 0, 10)).toBe(false);
 });
