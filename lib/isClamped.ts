@@ -15,5 +15,5 @@ export function isClamped(
 ): boolean {
   const min = a < b ? a : b;
   const max = a < b ? b : a;
-  return !(value < min || value > max);
+  return value >= min && value <= max;
 }
